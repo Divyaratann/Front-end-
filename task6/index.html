@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Where Data Meets Intelligence</title>
+    <link rel="stylesheet" href="styles.css">
+ </head>
+ <body>
+    <header class="site-header">
+        <div class="container">
+            <h1 class="site-title">Where Data Meets Intelligence</h1>
+            <h2 class="site-subtitle">Interactive Website Development — Task 6</h2>
+        </div>
+    </header>
+
+    <main class="site-main">
+        <div class="container">
+            <p class="notice">
+                This page includes the basic HTML structure with a title, headings, a paragraph,
+                and an image.
+            </p>
+            <img class="hero-image" src="https://picsum.photos/800/400" alt="Sample placeholder image">
+            <button id="colorToggleBtn" class="btn" type="button">Change Background Color</button>
+
+			<section id="api-demo" class="api-demo" aria-labelledby="api-demo-title">
+				<h3 id="api-demo-title">Latest Posts (JSONPlaceholder)</h3>
+				<p class="notice">Data below is fetched live from a public API.</p>
+				<div id="postsStatus" class="api-status" role="status" aria-live="polite"></div>
+				<ul id="postsList" class="posts-list" aria-busy="false"></ul>
+			</section>
+			
+			<section id="contact" class="form-section" aria-labelledby="contact-title">
+				<h3 id="contact-title">Get in touch</h3>
+				<form id="contactForm" novalidate>
+					<div class="form-row">
+						<label for="name">Full name</label>
+						<input type="text" id="name" name="name" autocomplete="name" required aria-describedby="nameError">
+						<p id="nameError" class="field-error" role="alert" aria-live="polite"></p>
+					</div>
+
+					<div class="form-row">
+						<label for="email">Email</label>
+						<input type="email" id="email" name="email" autocomplete="email" required aria-describedby="emailError">
+						<p id="emailError" class="field-error" role="alert" aria-live="polite"></p>
+					</div>
+
+					<div class="form-row grid-2">
+						<div>
+							<label for="password">Password</label>
+							<input type="password" id="password" name="password" required minlength="8" aria-describedby="passwordError">
+							<p id="passwordError" class="field-error" role="alert" aria-live="polite"></p>
+						</div>
+						<div>
+							<label for="confirmPassword">Confirm password</label>
+							<input type="password" id="confirmPassword" name="confirmPassword" required aria-describedby="confirmPasswordError">
+							<p id="confirmPasswordError" class="field-error" role="alert" aria-live="polite"></p>
+						</div>
+					</div>
+
+					<div class="form-row grid-2">
+						<div>
+							<label for="age">Age (optional)</label>
+							<input type="number" id="age" name="age" min="1" max="120" inputmode="numeric" aria-describedby="ageError">
+							<p id="ageError" class="field-error" role="alert" aria-live="polite"></p>
+						</div>
+						<div>
+							<label for="website">Website (optional)</label>
+							<input type="url" id="website" name="website" placeholder="https://example.com" aria-describedby="websiteError">
+							<p id="websiteError" class="field-error" role="alert" aria-live="polite"></p>
+						</div>
+					</div>
+
+					<div class="form-row">
+						<label for="message">Message</label>
+						<textarea id="message" name="message" rows="4" required minlength="10" aria-describedby="messageError"></textarea>
+						<p id="messageError" class="field-error" role="alert" aria-live="polite"></p>
+					</div>
+
+					<div class="form-row checkbox-row">
+						<input type="checkbox" id="terms" name="terms" required aria-describedby="termsError">
+						<label for="terms">I agree to the terms and privacy policy</label>
+					</div>
+					<p id="termsError" class="field-error" role="alert" aria-live="polite"></p>
+
+					<div class="form-actions">
+						<button class="btn" type="submit">Send message</button>
+					</div>
+
+					<p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+				</form>
+			</section>
+        </div>
+   </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2025 Interactive Website Development</p>
+        </div>
+    </footer>
+	<script src="script.js" defer></script>
+ </body>
+ </html>
+
+

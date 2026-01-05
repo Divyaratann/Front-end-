@@ -1,0 +1,116 @@
+/* Base styles */
+:root {
+  --bg-page: #f5f7fb;
+  --bg-header: #e8f0fe;
+  --bg-main: #ffffff;
+  --text-primary: #202124;
+  --text-accent: #1a73e8;
+  --text-muted: #5f6368;
+  --bg-footer: #202124;
+  --text-footer: #ffffff;
+  --radius-sm: 4px;
+  --space-1: 8px;
+  --space-2: 12px;
+  --space-3: 16px;
+  --space-4: 24px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  line-height: 1.5;
+}
+
+.site-header {
+  background-color: var(--bg-header);
+  padding: var(--space-3);
+}
+
+.site-title {
+  color: var(--text-accent);
+  font-size: 32px;
+  margin: 0;
+}
+
+.site-subtitle {
+  color: var(--text-muted);
+  font-size: 20px;
+  margin: var(--space-1) 0 0;
+}
+
+.site-main {
+  background-color: var(--bg-main);
+  padding: var(--space-3);
+}
+
+.notice {
+  color: var(--text-primary);
+  font-size: 16px;
+  background-color: #fffde7;
+  padding: var(--space-1);
+  border-radius: var(--radius-sm);
+  margin: 0 0 var(--space-3) 0;
+}
+
+.hero-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--radius-sm);
+}
+
+.site-footer {
+  background-color: var(--bg-footer);
+  color: var(--text-footer);
+  padding: var(--space-2);
+  text-align: center;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+/* Layout container for wider screens */
+.container {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding-left: var(--space-3);
+  padding-right: var(--space-3);
+}
+
+/* Responsive Typography & Spacing */
+@media (max-width: 1024px) {
+  .site-title { font-size: 28px; }
+  .site-subtitle { font-size: 18px; }
+  .notice { font-size: 16px; }
+}
+
+@media (max-width: 768px) {
+  .site-header { padding: var(--space-3); }
+  .site-main { padding: var(--space-3); }
+  .site-title { font-size: 24px; }
+  .site-subtitle { font-size: 16px; }
+  .notice { font-size: 15px; }
+  .container { padding-left: var(--space-3); padding-right: var(--space-3); }
+}
+
+@media (max-width: 480px) {
+  .site-header { padding: var(--space-2); }
+  .site-main { padding: var(--space-2); }
+  .site-title { font-size: 20px; }
+  .site-subtitle { font-size: 14px; }
+  .notice { font-size: 14px; padding: 6px; }
+}
+
+

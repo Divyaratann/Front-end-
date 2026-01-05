@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Where Data Meets Intelligence</title>
+    <link rel="stylesheet" href="styles.css">
+ </head>
+ <body>
+    <header class="site-header">
+        <div class="container">
+            <h1 class="site-title">Where Data Meets Intelligence</h1>
+            <h2 class="site-subtitle">Interactive Website Development — Task 4</h2>
+        </div>
+    </header>
+
+    <main class="site-main">
+        <div class="container">
+            <p class="notice">
+                This page includes the basic HTML structure with a title, headings, a paragraph,
+                and an image. Open it in your browser to verify everything renders correctly.
+            </p>
+            <img class="hero-image" src="https://picsum.photos/800/400" alt="Sample placeholder image">
+            <button id="colorToggleBtn" class="btn" type="button">Change Background Color</button>
+        </div>
+   </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2025 Interactive Website Development</p>
+        </div>
+    </footer>
+    <script>
+        (function () {
+            var button = document.getElementById('colorToggleBtn');
+            if (!button) return;
+
+            function randomColor() {
+                var r = Math.floor(Math.random() * 256);
+                var g = Math.floor(Math.random() * 256);
+                var b = Math.floor(Math.random() * 256);
+                return 'rgb(' + r + ', ' + g + ', ' + b + ')';
+            }
+
+            button.addEventListener('click', function () {
+                var color = randomColor();
+                document.body.style.backgroundColor = color;
+                var main = document.querySelector('.site-main');
+                if (main) {
+                    main.style.backgroundColor = color;
+                }
+            });
+        })();
+    </script>
+ </body>
+ </html>
+
+

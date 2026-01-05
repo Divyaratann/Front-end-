@@ -1,0 +1,14 @@
+{
+  "name": "task8-css-preprocessing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Task 8: Introduction to CSS Preprocessing with Sass",
+  "scripts": {
+    "build-css": "sass styles.scss styles.css --no-source-map --style=expanded",
+    "watch-css": "sass --watch styles.scss styles.css"
+  },
+  "devDependencies": {
+    "sass": "^1.80.0"
+  }
+}
+

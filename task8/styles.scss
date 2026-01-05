@@ -1,0 +1,139 @@
+// Variables
+$bg-page: #f5f7fb;
+$bg-header: #e8f0fe;
+$bg-main: #ffffff;
+$text-primary: #202124;
+$text-accent: #1a73e8;
+$text-muted: #5f6368;
+$bg-footer: #202124;
+$text-footer: #ffffff;
+
+$radius-sm: 4px;
+
+$space-1: 8px;
+$space-2: 12px;
+$space-3: 16px;
+$space-4: 24px;
+
+$fs-title-lg: 32px;
+$fs-title-md: 28px;
+$fs-title-sm: 24px;
+$fs-title-xs: 20px;
+
+$fs-subtitle-lg: 20px;
+$fs-subtitle-md: 18px;
+$fs-subtitle-sm: 16px;
+$fs-subtitle-xs: 14px;
+
+// Mixins
+@mixin respond-to($breakpoint) {
+  @if $breakpoint == large {
+    @media (max-width: 1024px) { @content; }
+  } @else if $breakpoint == medium {
+    @media (max-width: 768px) { @content; }
+  } @else if $breakpoint == small {
+    @media (max-width: 480px) { @content; }
+  }
+}
+
+// Base styles
+* { box-sizing: border-box; }
+
+html, body { height: 100%; }
+
+body {
+  margin: 0;
+  background-color: $bg-page;
+  color: $text-primary;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  line-height: 1.5;
+}
+
+// Header
+.site-header {
+  background-color: $bg-header;
+
+  .site-title {
+    color: $text-accent;
+    font-size: $fs-title-lg;
+    margin: 0;
+  }
+
+  .site-subtitle {
+    color: $text-muted;
+    font-size: $fs-subtitle-lg;
+    margin: $space-1 0 0;
+  }
+}
+
+// Main
+.site-main {
+  background-color: $bg-main;
+  padding: $space-3;
+
+  .notice { color: $text-primary; font-size: 16px; }
+
+  .hero-image {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: $radius-sm;
+  }
+
+  .api-demo { margin-top: $space-4; }
+  .api-status { margin: $space-2 0; color: $text-muted; }
+  .api-status[data-error="true"] { color: #b00020; }
+
+  // Forms
+  .form-section { margin-top: $space-4; }
+  label { font-weight: 600; }
+  .field-error { margin: 6px 0 0 0; color: #b00020; font-size: 13px; min-height: 18px; }
+  .is-invalid {
+    border-color: #b00020 !important;
+    box-shadow: 0 0 0 3px rgba(176, 0, 32, 0.12) !important;
+  }
+  .form-actions { margin-top: $space-3; }
+  .form-status { margin-top: $space-2; color: $text-muted; }
+}
+
+// Footer
+.site-footer {
+  background-color: $bg-footer;
+  color: $text-footer;
+  padding: $space-2;
+  text-align: center;
+
+  p { margin: 0; }
+}
+
+// Responsive Typography & Spacing
+@include respond-to(large) {
+  .site-header {
+    .site-title { font-size: $fs-title-md; }
+    .site-subtitle { font-size: $fs-subtitle-md; }
+  }
+  .site-main { .notice { font-size: 16px; } }
+}
+
+@include respond-to(medium) {
+  .site-header { padding: $space-3; }
+  .site-main { padding: $space-3; }
+  .site-header {
+    .site-title { font-size: $fs-title-sm; }
+    .site-subtitle { font-size: $fs-subtitle-sm; }
+  }
+  .container { padding-left: $space-3; padding-right: $space-3; }
+  .form-row.grid-2 { grid-template-columns: 1fr; }
+}
+
+@include respond-to(small) {
+  .site-header { padding: $space-2; }
+  .site-main { padding: $space-2; }
+  .site-header {
+    .site-title { font-size: $fs-title-xs; }
+    .site-subtitle { font-size: $fs-subtitle-xs; }
+  }
+  .site-main { .notice { font-size: 14px; padding: 6px; } }
+}
+
+

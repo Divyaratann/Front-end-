@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Where Data Meets Intelligence</title>
+    <link rel="stylesheet" href="styles.css">
+ </head>
+ <body>
+    <header class="site-header">
+        <div class="container">
+            <h1 class="site-title">Where Data Meets Intelligence</h1>
+            <h2 class="site-subtitle">Interactive Website Development — Task 5</h2>
+        </div>
+    </header>
+
+    <main class="site-main">
+        <div class="container">
+            <p class="notice">
+                This page includes the basic HTML structure with a title, headings, a paragraph,
+                and an image. Open it in your browser to verify everything renders correctly.
+            </p>
+            <img class="hero-image" src="https://picsum.photos/800/400" alt="Sample placeholder image">
+            <button id="colorToggleBtn" class="btn" type="button">Change Background Color</button>
+
+			<section id="api-demo" class="api-demo" aria-labelledby="api-demo-title">
+				<h3 id="api-demo-title">Latest Posts (JSONPlaceholder)</h3>
+				<p class="notice">Data below is fetched live from a public API.</p>
+				<div id="postsStatus" class="api-status" role="status" aria-live="polite"></div>
+				<ul id="postsList" class="posts-list" aria-busy="false"></ul>
+			</section>
+        </div>
+   </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2025 Interactive Website Development</p>
+        </div>
+    </footer>
+	<script src="script.js" defer></script>
+ </body>
+ </html>
+
+

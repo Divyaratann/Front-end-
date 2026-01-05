@@ -1,0 +1,138 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: #f5f7fb;
+  color: #202124;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  line-height: 1.5;
+}
+
+.site-header {
+  background-color: #e8f0fe;
+}
+.site-header .site-title {
+  color: #1a73e8;
+  font-size: 32px;
+  margin: 0;
+}
+.site-header .site-subtitle {
+  color: #5f6368;
+  font-size: 20px;
+  margin: 8px 0 0;
+}
+
+.site-main {
+  background-color: #ffffff;
+  padding: 16px;
+}
+.site-main .notice {
+  color: #202124;
+  font-size: 16px;
+}
+.site-main .hero-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+.site-main .api-demo {
+  margin-top: 24px;
+}
+.site-main .api-status {
+  margin: 12px 0;
+  color: #5f6368;
+}
+.site-main .api-status[data-error=true] {
+  color: #b00020;
+}
+.site-main .form-section {
+  margin-top: 24px;
+}
+.site-main label {
+  font-weight: 600;
+}
+.site-main .field-error {
+  margin: 6px 0 0 0;
+  color: #b00020;
+  font-size: 13px;
+  min-height: 18px;
+}
+.site-main .is-invalid {
+  border-color: #b00020 !important;
+  box-shadow: 0 0 0 3px rgba(176, 0, 32, 0.12) !important;
+}
+.site-main .form-actions {
+  margin-top: 16px;
+}
+.site-main .form-status {
+  margin-top: 12px;
+  color: #5f6368;
+}
+
+.site-footer {
+  background-color: #202124;
+  color: #ffffff;
+  padding: 12px;
+  text-align: center;
+}
+.site-footer p {
+  margin: 0;
+}
+
+@media (max-width: 1024px) {
+  .site-header .site-title {
+    font-size: 28px;
+  }
+  .site-header .site-subtitle {
+    font-size: 18px;
+  }
+  .site-main .notice {
+    font-size: 16px;
+  }
+}
+@media (max-width: 768px) {
+  .site-header {
+    padding: 16px;
+  }
+  .site-main {
+    padding: 16px;
+  }
+  .site-header .site-title {
+    font-size: 24px;
+  }
+  .site-header .site-subtitle {
+    font-size: 16px;
+  }
+  .container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .form-row.grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 480px) {
+  .site-header {
+    padding: 12px;
+  }
+  .site-main {
+    padding: 12px;
+  }
+  .site-header .site-title {
+    font-size: 20px;
+  }
+  .site-header .site-subtitle {
+    font-size: 14px;
+  }
+  .site-main .notice {
+    font-size: 14px;
+    padding: 6px;
+  }
+}

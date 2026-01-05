@@ -1,0 +1,146 @@
+/* Base styles */
+:root {
+  --bg-page: #f5f7fb;
+  --bg-header: #e8f0fe;
+  --bg-main: #ffffff;
+  --text-primary: #202124;
+  --text-accent: #1a73e8;
+  --text-muted: #5f6368;
+  --bg-footer: #202124;
+  --text-footer: #ffffff;
+  --radius-sm: 4px;
+  --space-1: 8px;
+  --space-2: 12px;
+  --space-3: 16px;
+  --space-4: 24px;
+  /* Bootstrap theme hook */
+  --bs-primary: var(--text-accent);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  line-height: 1.5;
+}
+
+.site-header { background-color: var(--bg-header); }
+
+.site-title {
+  color: var(--text-accent);
+  font-size: 32px;
+  margin: 0;
+}
+
+.site-subtitle {
+  color: var(--text-muted);
+  font-size: 20px;
+  margin: var(--space-1) 0 0;
+}
+
+.site-main {
+  background-color: var(--bg-main);
+  padding: var(--space-3);
+}
+
+.notice { color: var(--text-primary); font-size: 16px; }
+
+.hero-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--radius-sm);
+}
+
+.site-footer { background-color: var(--bg-footer); color: var(--text-footer); padding: var(--space-2); text-align: center; }
+
+.site-footer p {
+  margin: 0;
+}
+
+/* Use Bootstrap button styles; no custom .btn overrides to avoid conflicts */
+
+/* API demo */
+.api-demo {
+  margin-top: var(--space-4);
+}
+
+.api-status { margin: var(--space-2) 0; color: var(--text-muted); }
+
+.api-status[data-error="true"] {
+  color: #b00020;
+}
+
+/* Post list uses Bootstrap grid; no custom grid needed */
+
+/* Rely on Bootstrap's .container */
+
+/* Forms */
+.form-section {
+  margin-top: var(--space-4);
+}
+
+/* Using Bootstrap form spacing and grid */
+
+/* Using .form-check for checkbox rows */
+
+label { font-weight: 600; }
+
+/* Inputs rely on Bootstrap .form-control */
+
+.field-error {
+  margin: 6px 0 0 0;
+  color: #b00020;
+  font-size: 13px;
+  min-height: 18px;
+}
+
+.is-invalid {
+  border-color: #b00020 !important;
+  box-shadow: 0 0 0 3px rgba(176,0,32,0.12) !important;
+}
+
+.form-actions {
+  margin-top: var(--space-3);
+}
+
+.form-status {
+  margin-top: var(--space-2);
+  color: var(--text-muted);
+}
+
+/* Responsive Typography & Spacing */
+@media (max-width: 1024px) {
+  .site-title { font-size: 28px; }
+  .site-subtitle { font-size: 18px; }
+  .notice { font-size: 16px; }
+}
+
+@media (max-width: 768px) {
+  .site-header { padding: var(--space-3); }
+  .site-main { padding: var(--space-3); }
+  .site-title { font-size: 24px; }
+  .site-subtitle { font-size: 16px; }
+  .notice { font-size: 15px; }
+  .container { padding-left: var(--space-3); padding-right: var(--space-3); }
+  .form-row.grid-2 { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 480px) {
+  .site-header { padding: var(--space-2); }
+  .site-main { padding: var(--space-2); }
+  .site-title { font-size: 20px; }
+  .site-subtitle { font-size: 14px; }
+  .notice { font-size: 14px; padding: 6px; }
+}
+
+
